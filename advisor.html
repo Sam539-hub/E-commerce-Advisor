@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advisor - E-Commerce Business Model Advisor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1>E-Commerce Business Model Advisor</h1>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="advisor.html">Advisor</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="advisor">
+        <div class="container">
+            <div class="card">
+                <h2>Business Model Advisor</h2>
+                <form id="advisor-form">
+                    <div class="form-group">
+                        <label for="budget">Budget:</label>
+                        <select id="budget" name="budget" required>
+                            <option value="">Select Budget</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="business-type">Business Type:</label>
+                        <select id="business-type" name="business-type" required>
+                            <option value="">Select Business Type</option>
+                            <option value="Product">Product</option>
+                            <option value="Service">Service</option>
+                            <option value="Digital">Digital</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="risk">Risk Level:</label>
+                        <select id="risk" name="risk" required>
+                            <option value="">Select Risk Level</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="experience">Experience:</label>
+                        <select id="experience" name="experience" required>
+                            <option value="">Select Experience</option>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Expert">Expert</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn">Get Recommendation</button>
+                    <button type="button" id="reset-btn" class="btn secondary">Reset</button>
+                </form>
+            </div>
+            <div id="result" class="card result hidden">
+                <h3 id="model-title"></h3>
+                <p id="explanation"></p>
+                <div class="pros-cons">
+                    <div class="pros">
+                        <h4>Pros</h4>
+                        <ul id="pros-list"></ul>
+                    </div>
+                    <div class="cons">
+                        <h4>Cons</h4>
+                        <ul id="cons-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 E-Commerce Business Model Advisor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
